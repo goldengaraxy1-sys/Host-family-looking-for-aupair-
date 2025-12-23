@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Au Pair Program Details</title>
+  <meta name="description" content="General details about Au Pair cultural exchange programs.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial,sans-serif}
+    body{background:#f5f7fa;color:#333;line-height:1.6}
+    main{max-width:720px;margin:80px auto;background:#fff;padding:40px;border-radius:14px;
+         box-shadow:0 20px 40px rgba(0,0,0,.08)}
+    h2{font-size:28px;margin-bottom:20px;color:#222;text-align:center}
+    h3{margin-top:25px;margin-bottom:10px;color:#1a73e8}
+    p,li{font-size:15px}
+    ul{padding-left:20px;margin-bottom:15px}
+    .button{display:block;width:fit-content;margin:30px auto 0;
+            padding:14px 32px;background:#1a73e8;color:#fff;border:none;
+            border-radius:6px;font-weight:600;cursor:pointer}
+    .button:hover{background:#0d62d9}
+    .note{margin-top:20px;font-size:13px;color:#666;text-align:center}
+    @media(max-width:600px){
+      main{margin:40px 15px;padding:25px 20px}
+      h2{font-size:22px}
+      .button{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Au Pair Program – General Information</h2>
+
+    <p>
+      The Au Pair program is a <strong>cultural exchange</strong> arrangement
+      where participants live with host families and assist with childcare.
+    </p>
+
+    <h3>Allowance (Varies by Country)</h3>
+    <ul>
+      <li>Weekly allowance depends on placement</li>
+      <li>Non-drivers may receive a lower allowance</li>
+      <li>Some families offer driving lessons</li>
+    </ul>
+
+    <h3>Basic Requirements</h3>
+    <ul>
+      <li>Open to all nationalities</li>
+      <li>Gender and religion: no restriction</li>
+      <li>Interest in childcare and cultural exchange</li>
+    </ul>
+
+    <h3>Costs & Travel</h3>
+    <ul>
+      <li>Some programs assist with international travel</li>
+      <li>Local transport may depend on distance</li>
+    </ul>
+
+    <p style="font-size:13px;color:#555">
+      If this opportunity does not meet your expectations, you are free to leave the page at any time.
+    </p>
+
+    <button class="button" onclick="goNext()">Continue</button>
+
+    <div class="note">
+      This is not a job offer and no employment is guaranteed.
+    </div>
+  </main>
+
+  <script>
+    function goNext(){
+      window.location.href = "verify.html";
+    }
+  </script>
+</body>
+</html>
